@@ -1,11 +1,15 @@
-# Hello, I'm Kav!! ☀️
+<p align="center">
+  <img src="./banner.gif" width="100%" alt="Animated pixel-art New York City sunrise banner for Kavin Klien Quinto, BS Computer Science undergraduate at PUP Manila">
+</p>
 
-Currently studying BS Computer Science at the Polytechnic University of the Philippines.
+## ✦ About Me
 
-*A collection of things along the way.*
+Hello, I'm **Kav Klien**, a **BS Computer Science undergraduate** at the **Polytechnic University of the Philippines – Manila**. This is a small, quiet corner for the things I'm learning to make.
 
-This profile is a collection of the things I learn, create, experiment with, and occasionally get stuck on. Some projects may be simple, while others may start as ideas I simply wanted to try. Either way, they are all part of learning along the way.
+I like watching a small idea slowly become **something that works**. My focus is on **software development, problem solving, and project management**: building with care, staying with a problem until it begins to make sense, and growing **one patient step at a time**.
 
-There is always something new to figure out, something to improve, or something to try differently. I keep the process here from small experiments to things that are still a work in progress.
+Some projects here are **quiet coursework**. Others are experiments where I lose my way, begin again, and understand a little more than before. Each one, finished or not, leaves its mark on **who I am becoming**.
 
-✨ **Still learning. Still exploring.** ✨
+---
+
+<p align="center">✨ Still learning. Still exploring. ✨</p>
